@@ -395,7 +395,7 @@ export const optionRent = {
       heading: 'Long-term let — 1 cheque',
       rows: [
         { label: 'Gross rental income', value: 'AED 200,000' },
-        { label: 'Service charges (est.)', value: '− AED 42,500' },
+        { label: 'Service charges (est. ~AED 21/sqft)', value: '− AED 42,500' },
         { label: 'Property management (5%)', value: '− AED 10,000' },
         { label: 'Net rental income', value: 'AED 147,500', kind: 'subtotal' },
       ],
@@ -408,7 +408,7 @@ export const optionRent = {
       heading: 'Short-term let — 75% occupancy',
       rows: [
         { label: 'Gross rental income', value: 'AED 280,000' },
-        { label: 'Service charges (est.)', value: '− AED 42,500' },
+        { label: 'Service charges (est. ~AED 21/sqft)', value: '− AED 42,500' },
         { label: 'Holiday-home management (20%)', value: '− AED 56,000' },
         { label: 'Utilities, licensing & upkeep (est.)', value: '− AED 24,000' },
         { label: 'Net rental income', value: 'AED 157,500', kind: 'subtotal' },
@@ -544,7 +544,7 @@ export const optionCombined = {
           value: 'AED 300,000',
           note: '12 months, mid-point of AED 290,000 – 310,000',
         },
-        { label: 'Service charges (est.)', value: '− AED 42,500' },
+        { label: 'Service charges (est. ~AED 21/sqft)', value: '− AED 42,500' },
         { label: 'Property management (5%)', value: '− AED 15,000' },
         { label: 'Net rental income', value: 'AED 242,500', kind: 'subtotal' },
       ],
