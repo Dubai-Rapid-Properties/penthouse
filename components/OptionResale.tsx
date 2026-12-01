@@ -27,9 +27,7 @@ export default function OptionResale() {
               </p>
               <p className="mt-4 text-[14px] leading-relaxed text-body">{optionResale.renovation.scope}</p>
 
-              <div className="my-6 h-px w-full bg-charcoal/15" />
-
-              <p className="text-[11px] uppercase tracking-label text-charcoal/60">
+              <p className="mt-8 text-[11px] uppercase tracking-label text-charcoal/60">
                 {optionResale.renovation.timelineLabel}
               </p>
               <p className="mt-2 font-serif text-xl text-charcoal sm:text-2xl">{optionResale.renovation.timeline}</p>
