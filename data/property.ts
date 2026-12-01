@@ -487,9 +487,9 @@ export const optionResale = {
     heading: 'Renovation & Exit Strategy',
     budget: 'AED 700,000',
     scope:
-      'Budget covering electrical installations, flooring, window tint and doors, carpentry, AC systems, kitchen and bathroom upgrades, wall finishes, lighting, paint, decorative elements, furniture, appliances and interior décor.',
+      'Budget covering electrical installations, flooring, window tint and doors, carpentry, AC systems, kitchen and bathroom upgrades, increasing the living-room ceiling height by 25–30 cm, wall finishes, lighting, paint, decorative elements, furniture, appliances and interior décor.',
     timelineLabel: 'Estimated timeline',
-    timeline: '4–6 months',
+    timeline: 'Approximately 5–6 months',
     exit:
       'After renovation the investor can resell or retain the unit as a rental asset and benefit from potential future capital appreciation.',
   },
