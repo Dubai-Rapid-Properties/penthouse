@@ -243,7 +243,7 @@ export const assumptions = {
     'Cash purchase at the target price of AED 3,200,000. Mortgage and finance costs are not included.',
     'Acquisition costs: DIFC registration fee of 5% and agency fee of 2% of the purchase price.',
     'Service charges estimated at approximately AED 21 per sqft per year (about AED 43,200 for 2,057 sqft). The unit’s actual service-charge statement should be confirmed.',
-    'Long-term lettings: no management fee on the as-is let (Option 02); property management at 5% of rent after renovation (Option 04). Short-term lettings: holiday-home management at 15% of revenue, plus an estimated AED 24,000 a year for utilities, licensing and upkeep.',
+    'Long-term lettings: no property management fee is deducted. Short-term lettings: holiday-home management at 15% of revenue, plus an estimated AED 24,000 a year for utilities, licensing and upkeep.',
     'Holding costs while the unit is vacant (service charges and utilities): about AED 5,000 a month — AED 45,000 over ~9 months for Option 03 and AED 30,000 over ~6 months for Option 04.',
     'Resale costs: 2% agency fee on the sale price plus an estimated AED 5,000 for NOC and transfer administration.',
     'Resale values are based on current DIFC comparables. No capital appreciation is added to the resale scenarios.',
@@ -331,7 +331,7 @@ export const options = {
         'Rental income, resale value, total costs and combined ROI',
       ],
       renovation: 'optional',
-      figure: { label: 'Projected combined net profit', value: 'AED 1,082,800 – 1,278,800' },
+      figure: { label: 'Projected combined net profit', value: 'AED 997,800 – 1,193,800' },
     },
   ] satisfies OptionCard[],
 } as const;
@@ -525,16 +525,16 @@ export const optionCombined = {
     {
       heading: 'Renovation & holding costs',
       rows: [
-        { label: 'Renovation & furnishing', value: 'AED 600,000' },
+        { label: 'Renovation & furnishing', value: 'AED 700,000' },
         {
           label: 'Holding costs (est.)',
           value: 'AED 30,000',
           note: 'Service charges & utilities, ~6 months of works',
         },
-        { label: 'Total renovation & holding', value: 'AED 630,000', kind: 'subtotal' },
+        { label: 'Total renovation & holding', value: 'AED 730,000', kind: 'subtotal' },
       ],
     },
-    { rows: [{ label: 'Total investment', value: 'AED 4,054,000', kind: 'total' }] },
+    { rows: [{ label: 'Total investment', value: 'AED 4,154,000', kind: 'total' }] },
     {
       heading: 'Rental year — after renovation',
       rows: [
@@ -544,8 +544,7 @@ export const optionCombined = {
           note: '12 months, mid-point of AED 290,000 – 310,000',
         },
         { label: 'Service charges (est. ~AED 21/sqft)', value: '− AED 43,200' },
-        { label: 'Property management (5%)', value: '− AED 15,000' },
-        { label: 'Net rental income', value: 'AED 241,800', kind: 'subtotal' },
+        { label: 'Net rental income', value: 'AED 256,800', kind: 'subtotal' },
       ],
     },
     {
@@ -560,7 +559,7 @@ export const optionCombined = {
         { label: 'Net sale proceeds', value: 'AED 4,895,000 – 5,091,000' },
         {
           label: 'Gain on resale',
-          value: 'AED 841,000 – 1,037,000',
+          value: 'AED 741,000 – 937,000',
           note: 'Net sale proceeds less total investment',
           kind: 'subtotal',
         },
@@ -568,19 +567,19 @@ export const optionCombined = {
     },
   ] satisfies LedgerGroup[],
   yields: [
-    { label: 'Gross rental yield', value: '7.4%', note: 'Per year, on total investment' },
-    { label: 'Net rental yield', value: '6.0%', note: 'Per year, on total investment' },
+    { label: 'Gross rental yield', value: '7.2%', note: 'Per year, on total investment' },
+    { label: 'Net rental yield', value: '6.2%', note: 'Per year, on total investment' },
   ],
   results: [
     {
       label: 'Projected combined net profit',
-      value: 'AED 1,082,800 – 1,278,800',
+      value: 'AED 997,800 – 1,193,800',
       note: 'Gain on resale + 1 year net rent',
     },
     {
       label: 'Projected combined ROI',
-      value: '26.7% – 31.5%',
-      note: 'On AED 4,054,000 invested, over ~18 months',
+      value: '24.0% – 28.7%',
+      note: 'On AED 4,154,000 invested, over ~18 months',
     },
   ],
   comparison:
